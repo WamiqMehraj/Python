@@ -1,0 +1,5 @@
+print ("My name is wamiq mehraj teli ,I am a student at ILS institute  for course of data science and machine learning")  
+print("Some of my new hobbies are typing and learning new things in the field of data science and machine learning")
+print("this is my first practice file , writing about myself to get some idea about vs code ")
+print("there are two ways to run a python file in vs code , one is by using the terminal and the other is by using the run button on the top right corner of the vs code window ")
+print ("to save everythin in this file , we can use the shortcut key ctrl+s or by clicking on the file menu and then clicking on save option ")
