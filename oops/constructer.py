@@ -42,3 +42,4 @@ ciyaan=percentage('ciyaan','UP','78383',70,60,70,55,45)
 
 ciyaan.details()
 ciyaan.cal_total_makrs()
+
