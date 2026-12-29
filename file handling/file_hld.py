@@ -23,16 +23,30 @@
 
 
 #file creation
-with open('my_info2.txt','x') as variable:
-    variable.write('''
-Name:wamiq
-adress: zainkote,hmt
-profession:student
-    ''')
-    variable.close()
-#file reading
+# with open('my_info2.txt','x') as variable:
+#     variable.write('''
+# Name:wamiq
+# adress: zainkote,hmt
+# profession:student
+#     ''')
+#     variable.close()
+# #file reading
 
-with open ('my_info2.txt','r') as r:
-    a=r.read()
-    r.close()
-print(a)
+# with open ('my_info2.txt','r') as r:
+#     a=r.read()
+#     r.close()
+# print(a)
+
+
+
+
+#file creation
+# #creating a python file 
+# with open('student_inffo.py','x') as var:
+#     var.write(f'''
+# {for i in range(1,101):
+#     if i%2==0:
+#         print(i)
+#     else:
+#         pass_}''')̣
+#     var.close()

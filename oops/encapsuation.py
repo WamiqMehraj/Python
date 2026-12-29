@@ -24,6 +24,7 @@ class balance:
 
 obj1=balance(50000)
 obj1.__balance=50
+obj1.check_balance()
 print(obj1.__balance)
 
 
